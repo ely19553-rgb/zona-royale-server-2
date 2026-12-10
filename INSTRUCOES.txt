@@ -1,0 +1,12 @@
+ZONA ROYALE — PUBLICAÇÃO PELO CELULAR
+
+1) Abra o repositório do jogo no GitHub.
+2) Envie o arquivo index.html e o arquivo server-config.js para a raiz do repositório.
+3) Crie uma pasta chamada assets e envie TODOS os arquivos que estão dentro da pasta assets deste pacote.
+4) Não renomeie os arquivos nem altere a estrutura das pastas.
+5) Aguarde o Vercel concluir o deploy.
+
+O index.html foi dividido em scripts e imagens externos para que nenhum arquivo individual ultrapasse o limite de 25 MB do envio pelo site do GitHub.
+O servidor configurado é https://zona-royale-server-2.onrender.com
+
+Importante: envie a pasta assets inteira, preservando os nomes. O jogo depende desses arquivos.
