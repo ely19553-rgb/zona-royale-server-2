@@ -1,0 +1,27 @@
+ZONA ROYALE — ARQUIVOS ATUALIZADOS
+
+ARQUIVOS
+- index.html: jogo com criação e entrada em salas personalizadas.
+- server.js: servidor Express + Socket.IO com salas públicas.
+- package.json: dependências e comando de inicialização para Render ou outro host Node.
+- server-config.example.js: modelo para configurar a URL do servidor no site.
+
+PUBLICAÇÃO
+1. No repositório do jogo, substitua o index.html pelo index.html deste pacote.
+2. No repositório do servidor, coloque server.js e package.json na raiz.
+3. Publique o servidor em um host Node. O comando de inicialização é: npm start
+4. Configure a variável de ambiente PORT se o host solicitar (o servidor também usa PORT automaticamente).
+5. Copie server-config.example.js para server-config.js e troque a URL de exemplo pela URL HTTPS real do servidor.
+6. Coloque server-config.js na mesma pasta pública do index.html e publique o site novamente.
+
+ROTAS PARA TESTAR
+- / : informações do servidor
+- /health : estado de saúde
+- /api/servers : servidor público
+- /api/rooms : salas públicas abertas
+
+OBSERVAÇÕES
+- O servidor usa Node.js 18 ou superior.
+- O lobby mostra os bots configurados e os jogadores conectados.
+- Os bots usam a lógica local de bots que já existe no jogo; ainda não há IA autoritativa sincronizada pelo servidor.
+- A integração precisa ser testada depois que o servidor estiver publicado e server-config.js apontar para a URL correta.

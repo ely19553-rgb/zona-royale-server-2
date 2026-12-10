@@ -180,7 +180,7 @@ io.on('connection', socket => {
     const r = rooms.get(id);
     if (!r) return roomError(socket, 'Sala não encontrada. Confira o código.');
     if (r.started) return roomError(socket, 'Essa partida já começou.');
-    if (r.members.length >= r.capacity) return roomError(socket, 'Sala cheia.');
+    if (r.members.length + r.bots >= r.capacity) return roomError(socket, 'Sala cheia.');
     if (r.private && r.password !== String(data.password || '')) return roomError(socket, 'Senha incorreta.');
     if (playerRoom.has(socket.id)) leaveRoom(socket, false);
     const name = cleanName(data.playerName || data.namePlayer);
@@ -195,8 +195,8 @@ io.on('connection', socket => {
     if (!r) return roomError(socket, 'Você não está em uma sala.');
     if (r.hostId !== socket.id) return roomError(socket, 'Somente o líder pode iniciar a partida.');
     if (r.started || r.countdown) return;
-    io.to(r.id).emit('room-countdown', { seconds: 3 });
-    r.countdown = setTimeout(() => beginMatch(r), 3000);
+    io.to(r.id).emit('room-countdown', { seconds: 20 });
+    r.countdown = setTimeout(() => beginMatch(r), 20000);
   });
 
   socket.on('movimento', data => {

@@ -1,11 +1,15 @@
 {
-  "name": "zona-royale-public-server",
-  "version": "1.1.0",
+  "name": "zona-royale-server",
+  "version": "1.0.0",
   "private": true,
-  "description": "Servidor público multiplayer Socket.IO para Zona Royale, compatível com Android e navegadores",
+  "description": "Servidor multiplayer público do Zona Royale",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "express": "^4.21.2",
     "socket.io": "^4.8.1"
